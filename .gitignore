@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.env
+.env*.local
+.review-studio/
+data/
+artifacts/
+jobs/
+playwright-report/
+test-results/
+npm-debug.log*
+.DS_Store
+Thumbs.db

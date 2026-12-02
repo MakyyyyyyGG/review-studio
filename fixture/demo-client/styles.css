@@ -1,0 +1,265 @@
+/* Harborline Spatial — Synthetic Seed Fixture for Review Studio Acceptance Testing */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f5f3ee;
+  color: #1f2428;
+  line-height: 1.55;
+}
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #dcd7ce;
+}
+
+/* SEEDED MOBILE ISSUE: rigid minimum width and no-wrap nav force horizontal overflow on mobile */
+.header-inner {
+  width: 1120px;
+  min-width: 740px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.brand {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #14212b;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  white-space: nowrap;
+  min-width: 460px;
+}
+
+.nav-links a {
+  color: #2f3b44;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 2px 3px;
+}
+
+.nav-links a.active {
+  color: #0e4a6b;
+  border-bottom: 2px solid #0e4a6b;
+}
+
+/* SEEDED MOTION ISSUE: rapid continuous jitter + fast ticker with no prefers-reduced-motion */
+.motion-alert-strip {
+  background: #14212b;
+  color: #f3ede2;
+  overflow: hidden;
+  padding: 9px 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ticker-track {
+  display: inline-flex;
+  gap: 48px;
+  white-space: nowrap;
+  animation: fast-ticker 4.5s linear infinite;
+}
+
+@keyframes fast-ticker {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.jitter-card {
+  animation: jitter-banner 0.42s ease-in-out infinite alternate;
+}
+
+@keyframes jitter-banner {
+  0% {
+    transform: translateY(0px) rotate(-0.6deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(0.6deg);
+  }
+  100% {
+    transform: translateY(3px) rotate(-0.4deg);
+  }
+}
+
+.flicker-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #e9d9b7;
+  color: #5b4114;
+  font-size: 12px;
+  font-weight: 700;
+  transition: opacity 80ms linear;
+}
+
+.flicker-badge.is-dim {
+  opacity: 0.25;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 32px;
+  align-items: center;
+  padding: 28px 0 42px;
+}
+
+.hero h1 {
+  margin: 12px 0 14px;
+  font-family: Georgia, serif;
+  font-size: 46px;
+  line-height: 1.12;
+  color: #12202a;
+}
+
+.hero p {
+  font-size: 17px;
+  color: #465058;
+  margin: 0 0 22px;
+}
+
+.hero-panel {
+  background: #ffffff;
+  border: 1px solid #ddd6ca;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 10px 24px rgba(18, 32, 42, 0.08);
+}
+
+/* SEEDED MOBILE ISSUE: rigid 3-column fixed-pixel grid overflows narrow viewports */
+.spec-grid,
+.project-strip,
+.service-matrix {
+  display: grid;
+  grid-template-columns: 320px 320px 320px;
+  gap: 20px;
+  width: 1000px;
+  margin: 28px 0;
+}
+
+.info-card {
+  background: #ffffff;
+  border: 1px solid #ded8ce;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.info-card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: #14212b;
+}
+
+.info-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #525c64;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 440px 440px;
+  gap: 28px;
+  width: 908px;
+  margin-top: 24px;
+}
+
+.form-box {
+  background: #ffffff;
+  border: 1px solid #ded8ce;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.form-box label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 12px 0 4px;
+}
+
+.form-box input,
+.form-box textarea {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #c9c2b6;
+  border-radius: 6px;
+}
+
+/* SEEDED SHARED WEAK CTA (present on homepage + all 3 inner pages) */
+.shared-cta-band {
+  margin-top: 44px;
+  padding: 22px 24px;
+  background: #f0ede6;
+  border-top: 1px solid #e1dcd2;
+  border-bottom: 1px solid #e1dcd2;
+}
+
+.shared-cta-band p {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: #8f8b83;
+}
+
+.weak-cta-btn {
+  display: inline-block;
+  background: #ece9e2;
+  color: #b6b2aa;
+  border: 1px solid #e2dfd7;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 400;
+  text-decoration: none;
+  border-radius: 2px;
+}
+
+.site-footer {
+  background: #182128;
+  color: #c2cad0;
+  padding: 24px;
+  font-size: 13px;
+  margin-top: 48px;
+}
+
+.footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.seed-label {
+  font-family: Consolas, monospace;
+  font-size: 12px;
+  color: #93a3ae;
+}

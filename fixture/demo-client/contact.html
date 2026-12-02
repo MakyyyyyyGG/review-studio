@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Studio Inquiry — Harborline Spatial</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="./index.html">Harborline Spatial</a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="./index.html">Overview</a>
+          <a href="./services.html">Acoustic Services</a>
+          <a href="./work.html">Selected Work</a>
+          <a class="active" href="./contact.html">Studio Inquiry</a>
+          <a href="./contact.html#consult">Request Brief</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="motion-alert-strip" aria-label="Studio announcements">
+      <div class="ticker-track">
+        <span>Direct Engineering Consultations</span>
+        <span>Response Within Two Business Days</span>
+        <span>Seattle &amp; Portland Field Labs</span>
+        <span>Direct Engineering Consultations</span>
+        <span>Response Within Two Business Days</span>
+        <span>Seattle &amp; Portland Field Labs</span>
+      </div>
+    </div>
+
+    <main class="container" id="consult">
+      <span class="flicker-badge">Project Intake</span>
+      <h1 style="font-family: Georgia, serif; font-size: 38px; margin: 12px 0 10px">Start an acoustic brief</h1>
+      <p style="max-width: 65ch; color: #465058">
+        Share room dimensions, construction phase, and target completion dates for an initial feasibility review.
+      </p>
+
+      <div class="contact-grid">
+        <form class="form-box" data-demo-contact-form>
+          <h2 style="margin-top: 0; font-size: 20px">Project details</h2>
+          <label for="c-name">Your name</label>
+          <input id="c-name" name="name" type="text" placeholder="Jordan Ellis" required />
+
+          <label for="c-email">Work email</label>
+          <input id="c-email" name="email" type="email" placeholder="jordan@studio.example" required />
+
+          <label for="c-notes">Room type &amp; acoustic goals</label>
+          <textarea id="c-notes" name="notes" rows="4" placeholder="140 sqm listening space, target RT60 0.5s"></textarea>
+
+          <div style="margin-top: 14px">
+            <button type="submit" class="weak-cta-btn">Click here</button>
+          </div>
+          <p data-form-status style="font-size: 13px; color: #1d6b4f; margin: 10px 0 0"></p>
+        </form>
+
+        <aside class="info-card jitter-card">
+          <h3>Field Laboratories</h3>
+          <p style="margin-bottom: 12px">
+            <strong>Seattle Studio</strong><br />
+            418 Western Ave, Suite 300<br />
+            Mon–Fri, 09:00–17:30 PT
+          </p>
+          <p>
+            <strong>Portland Acoustic Shop</strong><br />
+            1024 SE Morrison St<br />
+            By appointment for timber baffle mockups
+          </p>
+        </aside>
+      </div>
+
+      <section class="shared-cta-band" aria-label="Shared consultation call to action">
+        <p>
+          Looking for our acoustic measurement checklist before booking a site walk?
+        </p>
+        <a class="weak-cta-btn" href="./services.html">Click here</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>© 2026 Harborline Spatial</span>
+        <span class="seed-label">Synthetic seed fixture for Review Studio acceptance testing</span>
+      </div>
+    </footer>
+
+    <script src="./site.js"></script>
+  </body>
+</html>
